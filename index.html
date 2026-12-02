@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Sweet Crumbs Bakery - Fresh cakes, pastries, cookies and breads."
+    >
+
+    <title>Sweet Crumbs 
+        PEREPENDRA YADAV | Artisan Bakery</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <span>Sweet</span> Crumbs
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#menu">Menu</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#reviews">Reviews</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+        <div class="nav-actions">
+
+            <button class="cart-btn" id="cartButton">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span id="cartCount">0</span>
+            </button>
+
+            <button class="menu-btn" id="menuButton">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            FRESHLY BAKED • EVERY MORNING
+        </p>
+
+        <h1>
+            Happiness is<br>
+            <span>freshly baked.</span>
+        </h1>
+
+        <p class="hero-text">
+            Handmade cakes, buttery pastries and delicious breads
+            crafted with love and the finest ingredients.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="primary-btn">
+                Explore Menu
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Our Story
+            </a>
+
+        </div>
+
+        <div class="hero-info">
+
+            <div>
+                <strong>4.9/5</strong>
+                <span>Customer Rating</span>
+            </div>
+
+            <div>
+                <strong>10+</strong>
+                <span>Years Baking</span>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <span>Fresh Daily</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="image-circle"></div>
+
+        <div class="floating-card">
+
+            <div class="mini-icon">
+                🍰
+            </div>
+
+            <div>
+                <strong>Today's Special</strong>
+                <p>Strawberry Cake</p>
+            </div>
+
+            <span>₹499</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            WHAT WE BAKE
+        </p>
+
+        <h2>
+            Something delicious<br>
+            for everyone
+        </h2>
+
+    </div>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <div class="category-icon">🎂</div>
+            <h3>Cakes</h3>
+            <p>Birthday & celebration cakes</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🥐</div>
+            <h3>Pastries</h3>
+            <p>Fresh buttery pastries</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🍪</div>
+            <h3>Cookies</h3>
+            <p>Crunchy & delicious treats</p>
+        </div>
+
+        <div class="category-card">
+            <div class="category-icon">🍞</div>
+            <h3>Breads</h3>
+            <p>Fresh artisan breads</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MENU ================= -->
+
+<section class="menu-section" id="menu">
+
+    <div class="section-heading center">
+
+        <p class="section-label">
+            OUR MENU
+        </p>
+
+        <h2>
+            Baked with love
+        </h2>
+
+        <p>
+            Discover our customer favorites, made fresh every day.
+        </p>
+
+    </div>
+
+
+    <!-- FILTER BUTTONS -->
+
+    <div class="filters">
+
+        <button class="filter-btn active" data-category="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-category="cake">
+            Cakes
+        </button>
+
+        <button class="filter-btn" data-category="pastry">
+            Pastries
+        </button>
+
+        <button class="filter-btn" data-category="cookie">
+            Cookies
+        </button>
+
+        <button class="filter-btn" data-category="bread">
+            Breads
+        </button>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+
+    <div class="products" id="products">
+
+        <div class="product-card" data-category="cake">
+
+            <div class="product-image cake-image">
+                🎂
+
+                <span class="badge">
+                    Bestseller
+                </span>
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Strawberry Dream
+                    </h3>
+
+                    <span class="rating">
+                        ★ 4.9
+                    </span>
+
+                </div>
+
+                <p>
+                    Vanilla sponge, fresh strawberries
+                    and creamy frosting.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹499
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Strawberry Dream"
+                        data-price="499"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card" data-category="pastry">
+
+            <div class="product-image pastry-image">
+                🥐
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Butter Croissant
+                    </h3>
+
+                    <span class="rating">
+                        ★ 4.8
+                    </span>
+
+                </div>
+
+                <p>
+                    Golden, flaky and buttery French
+                    style croissant.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹149
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Butter Croissant"
+                        data-price="149"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card" data-category="cake">
+
+            <div class="product-image chocolate-image">
+                🍫
+
+                <span class="badge">
+                    Popular
+                </span>
+
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Chocolate Fudge
+                    </h3>
+
+                    <span class="rating">
+                        ★ 5.0
+                    </span>
+
+                </div>
+
+                <p>
+                    Rich chocolate cake with silky
+                    fudge frosting.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹599
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Chocolate Fudge"
+                        data-price="599"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card" data-category="cookie">
+
+            <div class="product-image cookie-image">
+                🍪
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Choco Chip Cookies
+                    </h3>
+
+                    <span class="rating">
+                        ★ 4.7
+                    </span>
+
+                </div>
+
+                <p>
+                    Soft cookies packed with chocolate
+                    chips.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹199
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Choco Chip Cookies"
+                        data-price="199"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card" data-category="bread">
+
+            <div class="product-image bread-image">
+                🍞
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Artisan Sourdough
+                    </h3>
+
+                    <span class="rating">
+                        ★ 4.9
+                    </span>
+
+                </div>
+
+                <p>
+                    Naturally fermented bread with
+                    crispy crust.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹249
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Artisan Sourdough"
+                        data-price="249"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card" data-category="pastry">
+
+            <div class="product-image cupcake-image">
+                🧁
+            </div>
+
+            <div class="product-content">
+
+                <div class="product-top">
+
+                    <h3>
+                        Vanilla Cupcake
+                    </h3>
+
+                    <span class="rating">
+                        ★ 4.8
+                    </span>
+
+                </div>
+
+                <p>
+                    Soft vanilla cupcake with creamy
+                    buttercream.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        ₹99
+                    </strong>
+
+                    <button
+                        class="add-cart"
+                        data-name="Vanilla Cupcake"
+                        data-price="99"
+                    >
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="about-image">
+
+        <div class="about-card">
+            <span>Since</span>
+            <strong>2016</strong>
+        </div>
+
+    </div>
+
+    <div class="about-content">
+
+        <p class="section-label">
+            OUR STORY
+        </p>
+
+        <h2>
+            Baked with passion,<br>
+            served with love.
+        </h2>
+
+        <p>
+            Sweet Crumbs started with a simple dream:
+            to bring the warmth of homemade baking to
+            our neighborhood.
+        </p>
+
+        <p>
+            Every morning, our bakers arrive before sunrise
+            to prepare fresh breads, cakes and pastries
+            using carefully selected ingredients.
+        </p>
+
+        <div class="about-features">
+
+            <div>
+                <span>✓</span>
+                <p>Fresh ingredients</p>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <p>Baked every morning</p>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <p>No artificial preservatives</p>
+            </div>
+
+            <div>
+                <span>✓</span>
+                <p>Made with love</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REVIEWS ================= -->
+
+<section class="reviews" id="reviews">
+
+    <div class="section-heading center">
+
+        <p class="section-label">
+            HAPPY CUSTOMERS
+        </p>
+
+        <h2>
+            Loved by our community
+        </h2>
+
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "The chocolate cake was absolutely
+                delicious! Fresh, soft and perfectly sweet."
+            </p>
+
+            <div class="customer">
+                <div class="avatar">A</div>
+
+                <div>
+                    <strong>
+                        Ananya Sharma
+                    </strong>
+
+                    <span>
+                        Regular Customer
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Their croissants are amazing. It feels
+                like a little piece of France in our city!"
+            </p>
+
+            <div class="customer">
+                <div class="avatar">R</div>
+
+                <div>
+                    <strong>
+                        Rahul Verma
+                    </strong>
+
+                    <span>
+                        Food Lover
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Beautiful cakes and wonderful service.
+                My birthday cake was perfect!"
+            </p>
+
+            <div class="customer">
+                <div class="avatar">P</div>
+
+                <div>
+                    <strong>
+                        Priya Singh
+                    </strong>
+
+                    <span>
+                        Happy Customer
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-content">
+
+        <p class="section-label">
+            VISIT US
+        </p>
+
+        <h2>
+            Come say hello!
+        </h2>
+
+        <p>
+            Drop by for a fresh pastry, a warm cup of coffee
+            and a little sweetness.
+        </p>
+
+        <div class="contact-info">
+
+            <div>
+                <i class="fa-solid fa-location-dot"></i>
+
+                <span>
+                    123 Bakery Street,<br>
+                    Lucknow, Uttar Pradesh
+                </span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    +91 98765 43210
+                </span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-clock"></i>
+
+                <span>
+                    Mon - Sun: 8:00 AM - 9:00 PM
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <form class="contact-form" id="contactForm">
+
+        <h3>
+            Send us a message
+        </h3>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit" class="primary-btn">
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div>
+
+            <a href="#home" class="logo">
+                <span>Sweet</span> Crumbs
+            </a>
+
+            <p>
+                Freshly baked happiness,
+                every single day.
+            </p>
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+            <h4>Opening Hours</h4>
+
+            <p>Monday - Friday</p>
+            <strong>8:00 AM - 9:00 PM</strong>
+
+            <p>Saturday - Sunday</p>
+            <strong>9:00 AM - 10:00 PM</strong>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>
+            © 2026 Sweet Crumbs Bakery. All Rights Reserved.
+        </p>
+
+        <p>
+            Made with ❤️ and lots of butter.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= CART SIDEBAR ================= -->
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>
+            Your Cart
+        </h2>
+
+        <button id="closeCart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+        <div class="empty-cart">
+            <div>🛍️</div>
+
+            <h3>
+                Your cart is empty
+            </h3>
+
+            <p>
+                Add something delicious!
+            </p>
+        </div>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="total">
+
+            <span>
+                Total
+            </span>
+
+            <strong id="cartTotal">
+                ₹0
+            </strong>
+
+        </div>
+
+        <button class="checkout-btn" id="checkoutBtn">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- TOAST -->
+
+<div class="toast" id="toast">
+    <i class="fa-solid fa-check"></i>
+    <span>Added to cart!</span>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
